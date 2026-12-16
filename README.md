@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20172257.svg)](https://doi.org/10.5281/zenodo.20172257)
 
-**Author:** Andres German Garcia  
+**Author:** Andrés Germán García  
 **Role:** Investigador Titular Independiente  
 **Contact:** andrewgg19@gmail.com  
 **Year:** 2026
@@ -104,9 +104,9 @@ The paper connects a common structural pattern across domains:
 
 The archived publication is available on [Zenodo](https://zenodo.org/records/20172257), published on 2026-05-13. Its deposit contains `selection-symmetry-diagnostics-main.zip`, including this repository's manuscript source, scripts, README, and original citation metadata.
 
-Cite the publication using Zenodo's registered title and author:
+Preferred citation:
 
-> German Garcia, A. (2026). *The Filter Can Also Create Correlations: Invariance and Mathematical Homology*. Zenodo. https://doi.org/10.5281/zenodo.20172257
+> Germán García, A. (2026). *The Filter Can Also Create Correlations: Invariance and Mathematical Homology*. Zenodo. https://doi.org/10.5281/zenodo.20172257
 
 The extended subtitle used in this README describes the research program; the citation above preserves the registered publication title. `CITATION.cff` provides this publication as the preferred citation while retaining the repository's software metadata.
 
