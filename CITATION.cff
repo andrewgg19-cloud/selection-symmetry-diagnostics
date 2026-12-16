@@ -3,8 +3,8 @@ title: "The Filter Can Also Create Correlations: Invariance, Mathematical Homolo
 message: "Please cite the archived publication in preferred-citation. For specific code changes, also identify the release or commit used."
 type: software
 authors:
-  - family-names: "German Garcia"
-    given-names: "Andres"
+  - family-names: "Germán García"
+    given-names: "Andrés"
 date-released: 2026-04-29
 repository-code: "https://github.com/andrewgg19-cloud/selection-symmetry-diagnostics"
 license: MIT
@@ -19,8 +19,8 @@ preferred-citation:
   type: generic
   title: "The Filter Can Also Create Correlations: Invariance and Mathematical Homology"
   authors:
-    - family-names: "German Garcia"
-      given-names: "Andres"
+    - family-names: "Germán García"
+      given-names: "Andrés"
   year: 2026
   month: 5
   publisher:
